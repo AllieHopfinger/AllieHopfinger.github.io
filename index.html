@@ -1,10 +1,85 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>Home Page</title>
-    </head>
+<html lang="en">
+  <head>
+    <title>My Personal Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="description" content="This website is an overview of Allie Hopfinger's hobbies, family, personal information, and favorite music. It's an All About Allie page!">
+    <link rel="stylesheet" href="style.css">
+    
+    <!--Google font code pasted-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital@0;1&display=swap" rel="stylesheet">
+  </head>
+  <body>
+      <!--Header-->
+      <header>
+        <h1>
+          My Personal Website
+        </h1>
+      </header>
+      <!-- LOCK INNN-->
+      
+      <!--Nav bar, have link to home, family, hobbies, and music -->
+    <nav id="navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="hobbies.html">Hobbies</a></li>
+        <li><a href="music.html">Music</a></li>
+      </ul>
+    </nav>
 
-    <body>
-        <h1>Hello World!</h1>
-    </body>
+    <main id="container">
+    <!--introduction-->
+      <section id="second">
+        <h2>Greetings from the author!</h2>
+      </section>
+      
+      <div id="personal_p">
+        <img class="personal_image" src="img/personalpic.png" alt="Personal Picture" aria-hidden="true" style="box-shadow:0px 4px 10px #000000; margin-top: 20px;">
+        <div class="personal_desc">
+          <p>
+            Hello, here is my personal website! I am Allie Hopfinger and I am starting 
+            my sophomore year at K-State. My current major is Digital Innovation in Media. 
+            I am a part of Manhappenin Magazine and work at the Recreational Complex. Some 
+            fun facts: I am a twin, my favorite colors are red and green, and I am allergic 
+            to apples. If you visit the other pages, you will learn more about my family, hobbies, and 
+            favorite music!
+          </p>
+          <!--requirement combined-->
+          <form style="padding-left:15%; padding-top:10px;">
+            <label for="welcome-message">Write a welcome message:</label>
+            <input type="text" id="welcome-message">
+            <button id="styled-button" type="submit">Send Message</button>
+          </form>
+        </div>  
+      </div>
+
+    </main>
+
+    <footer>
+      <p>Contact me at my student email: alhop369@ksu.edu </p>
+    </footer>
+    <!--requirement combined-->
+    <script>
+      
+      var button = document.getElementById("styled-button");
+
+      button.style.backgroundColor="darkblue"
+      button.style.color="white"
+      button.style.padding= "10px 20px";
+      button.style.margin= "2%"
+
+      button.addEventListener("click", function(){
+        button.style.backgroundColor= "aquamarine"
+        button.style.color= "green"
+        button.style.padding= "10px 20px";
+        button.style.margin= "2%"
+      }
+    );
+    </script>
+
+  </body>
 </html>
