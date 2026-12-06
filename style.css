@@ -16,36 +16,37 @@ header {
 }
 
 
-/** nav style **/
-nav ul {
-  list-style: none;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap:4px;
-  margin:0% 1% 1%;
-  padding:0;
-  background-color:rgb(1, 108, 170);
-  color:#ffffff;
+/** Bootstrap nav bar styles **/
+
+#mainNavbar {
+  justify-content:center;
 }
 
-nav a{
-  display:block;
-  color:#ffffff;
-  padding:12px 14px;
-  text-decoration: underline;
+
+
+#navigation {
+  background-color: rgb(1, 108, 170);
+  margin: 0% 1% 1%;
+}
+
+#navigation .navbar-brand,
+#navigation .nav-link {
+  color: #ffffff;
+}
+
+#navigation .nav-link {
+  text-decoration: none;
   text-underline-offset: 2px;
 }
 
-nav a:hover {
-  background-color:rgb(227, 240, 247);
-  color:rgb(1, 108, 170);
-  text-decoration: none;
+#navigation .nav-link:hover,
+#navigation .nav-link:focus {
+  background-color: rgb(227, 240, 247);
+  color: rgb(1, 108, 170);
 }
 
-/** body style **/
 
-  /** overall stuff **/
+/** overall stuff **/
 #container{
   display:flex;
   flex-direction: column;
@@ -70,11 +71,12 @@ nav a:hover {
 }
 
 
-  /** personal **/
+/** personal **/
 #personal_p{
   display:flex;
   flex-direction: row; 
   padding-left: 20px;
+  align-items:center;
 }
 
 #personal_p p{
@@ -87,9 +89,7 @@ nav a:hover {
   display: block;
   width: 300px;
   max-width: 100%;
-  height: auto;
   max-height: 340px;
-  flex-shrink: 1;
   margin-top:2%;
 }
 
@@ -98,8 +98,8 @@ nav a:hover {
   display:flex;
   align-items: center;
   justify-content: space-around;
-  background-color: rgb(141, 182, 168);
-  color:white;
+  background-color: rgb(143, 190, 228);
+  color:rgba(0, 0, 0);
   padding:15px;
   text-align: center;
 }
@@ -119,8 +119,9 @@ nav a:hover {
   flex-wrap: wrap;
   box-sizing: border-box;
   margin:2%;
-  padding:10px 15px;
-  justify-content:space-around;
+  padding-top:10px;
+  justify-content:space-between;
+  justify-items:center;
   align-items: center;
   background-color: rgb(1, 108, 170);
 }
@@ -131,19 +132,12 @@ nav a:hover {
 
 .album_cover{
   background-color:#4cc3eb;
-  box-sizing: border-box;
   width:170px;
-  max-width:100%;
-  padding: 10px;
-  margin: 0 0 2% 0;
+  padding: 10px 0px 5px 20px;
+  margin: 0 0 2% 2%;
   align-content: center;
 }
 
-.album_cover img{
-  display:block;
-  max-width:100%;
-  height:auto;
-}
 
   /** hobby stuff **/
 #hobbies_p{
@@ -164,23 +158,85 @@ nav a:hover {
   color:#ffffff;
 }
 
-/** footer section **/
-footer{
-  background-color:rgb(1, 108, 170);
-  margin:2%;
-  padding:3px 3px 3px 3px;
-  text-align:center;
-  color:#ffffff;
+
+/** adding the holiday section **/
+
+#holiday_p {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 2%;
+  padding: 20px;
+  justify-content: space-around;
+  align-items: center;
+  gap: 25px;
+  background-color: rgb(1, 108, 170);
+  color: #ffffff;
 }
+
+.holiday-art {
+  background-color: #4cc3eb;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.holiday-art svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.holiday-art img {
+    width: 100%;
+    max-width: 440px;
+    height: auto;
+}
+
+.holiday-description {
+  max-width: 650px;
+  padding: 15px;
+}
+
+/** holiday dropdown **/
+.holiday-dropdown {
+  display: none;
+  background-color: #ffffff;
+  color: rgb(0, 73, 115);
+  padding: 12px 25px;
+  margin-top: 8px;
+  border-radius: 5px;
+}
+
+.holiday-dropdown.show {
+  display: block;
+}
+
+#myBtn {
+  background-color: #ffffff;
+  color: rgb(0, 73, 115);
+  border: 2px solid rgb(0, 73, 115);
+  padding: 10px 16px;
+  border-radius: 5px;
+}
+
+#myBtn:hover,
+#myBtn:focus {
+  background-color: rgb(227, 240, 247);
+}
+
+/** footer section **/
+footer {
+  background-color: rgb(1, 108, 170);
+  margin: 2%;
+  padding: 3px;
+  text-align: center;
+  color: #ffffff;
+}
+
+
 
 /** media query attempt number 1000 **/
 
 @media (max-width:650px) {
-  nav li {
-    text-align: center;
-    width:40%
-  }
-
   #family_p {
     flex-direction:column;
   }
@@ -197,7 +253,26 @@ footer{
     width:40%;
   }
 
+  .album_cover {
+    width: 40%;
+    align-items: center;
+  }
+
+  #personal_p {
+  flex-direction: column;
+  padding-left: 0;
+  }
+  
+  .personal_image {
+    max-width: 90%;
+    height: auto;
+  }
+
   #hobbies_p{
     justify-content:center;
+  }
+  
+  #holiday_p {
+    flex-direction: column;
   }
 }
