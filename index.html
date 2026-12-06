@@ -4,7 +4,11 @@
     <title>My Personal Website</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
-    <meta name="description" content="This website is an overview of Allie Hopfinger's hobbies, family, personal information, and favorite music. It's an All About Allie page!">
+    <meta name="description" content="This website is an overview of Allie Hopfinger's hobbies, family, personal information, and favorite music. It's an All About Allie page! Now including holiday activities!">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    
     <link rel="stylesheet" href="style.css">
     
     <!--Google font code pasted-->
@@ -12,6 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital@0;1&display=swap" rel="stylesheet">
   </head>
+
   <body>
       <!--Header-->
       <header>
@@ -21,15 +26,32 @@
       </header>
       <!-- LOCK INNN-->
       
-      <!--Nav bar, have link to home, family, hobbies, and music -->
-    <nav id="navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="family.html">Family</a></li>
-        <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="music.html">Music</a></li>
-      </ul>
-    </nav>
+      <!--Nav bar, have link to home, family, hobbies NOW HOLIYAYS, and music -->
+      <!--CHANGE TO BOOTSTRAP-->
+      <!-- Copied from bootstrap -->
+      <nav id="navigation" class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="navbar-nav justify-content-center w-100">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="family.html">Family</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="hobbies.html">Hobbies & Holidays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="music.html">Music</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      </nav>
 
     <main id="container">
     <!--introduction-->
@@ -38,7 +60,7 @@
       </section>
       
       <div id="personal_p">
-        <img class="personal_image" src="img/personalpic.png" alt="Personal Picture" aria-hidden="true" style="box-shadow:0px 4px 10px #000000; margin-top: 20px;">
+        <img class="personal_image" src="img/personalpic.png" alt="Personal Picture" style="box-shadow:0px 4px 10px #000000; margin-top: 20px;">
         <div class="personal_desc">
           <p>
             Hello, here is my personal website! I am Allie Hopfinger and I am starting 
@@ -48,11 +70,12 @@
             to apples. If you visit the other pages, you will learn more about my family, hobbies, and 
             favorite music!
           </p>
+          
           <!--requirement combined-->
           <form style="padding-left:15%; padding-top:10px;">
             <label for="welcome-message">Write a welcome message:</label>
             <input type="text" id="welcome-message">
-            <button id="styled-button" type="submit">Send Message</button>
+            <button id="styled-button" type="button">Send Message</button>
           </form>
         </div>  
       </div>
@@ -80,6 +103,9 @@
       }
     );
     </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
 
   </body>
 </html>
