@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
     <meta name="description" content="This website is an overview of Allie Hopfinger's hobbies, family, personal information, and favorite music. It's an All About Allie page!">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
     <link rel="stylesheet" href="style.css" type="text/css">
     
     <!--Google font code pasted-->
@@ -12,6 +16,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital@0;1&display=swap" rel="stylesheet">
   </head>
+
   <body>
       <!--Header-->
       <header>
@@ -22,14 +27,31 @@
       
       <!-- LOCK INNN-->
 
-      <!--Nav bar, have link to home, family, hobbies, and music -->
-      <nav id="navigation">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="family.html">Family</a></li>
-          <li><a href="hobbies.html">Hobbies</a></li>
-          <li><a href="music.html">Music</a></li>
-        </ul>
+      <!--Nav bar, have link to home, family, hobbies NOW HOLIYAYS, and music -->
+      <!--CHANGE TO BOOTSTRAP-->
+      <!-- Copied from bootstrap -->
+      <nav id="navigation" class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="family.html">Family</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="hobbies.html">Hobbies & Holidays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="music.html">Music</a>
+            </li>
+          </ul>
+        </div>
+      </div>
       </nav>
 
     <main id="container">
@@ -40,22 +62,22 @@
       </section>
       <div id="music_p">
         <div class="album_cover">
-        <img src="img/sally.png" alt="album pic" width="150" aria-hidden="true">
+        <img src="img/sally.png" alt="album pic" width="150">
         <p class="song-title"><b>Sally</b> by Role Model</p>
         </div>
 
         <div class="album_cover">
-        <img src="img/justlike.png" alt="album pic" width="150" aria-hidden="true">
+        <img src="img/justlike.png" alt="album pic" width="150">
         <p class="song-title"><b>Just Like Heaven</b> by The Cure</p>
         </div>
 
         <div class="album_cover">
-        <img src="img/olivia.png" alt="album pic" width="150" aria-hidden="true">
+        <img src="img/olivia.png" alt="album pic" width="150">
         <p class="song-title"><b>Expectations</b> by Olivia Rodrigo</p>
         </div>
 
         <div class="album_cover">
-        <img src="img/slay.png" alt="album pic" width="150" aria-hidden="true">
+        <img src="img/slay.png" alt="album pic" width="150">
         <p class="song-title"><b>Brand new chanel$</b> by Slayyyter</p>
         </div>
         
@@ -66,5 +88,7 @@
     <footer>
       <p>Contact me at my student email: alhop369@ksu.edu </p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+
   </body>
 </html>
