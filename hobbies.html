@@ -5,6 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="utf-8">
     <meta name="description" content="This website is an overview of Allie Hopfinger's hobbies, family, personal information, and favorite music. It's an All About Allie page!">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css" type="text/css">
     
     <!--Google font code pasted-->
@@ -19,17 +22,34 @@
         <h1>My Personal Website</h1>
       </header>
 
-      <!--Nav bar, have link to home, family, hobbies, and music -->
-    <nav id="navigation">
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="family.html">Family</a></li>
-        <li><a href="hobbies.html">Hobbies</a></li>
-        <li><a href="music.html">Music</a></li>
-      </ul>
-    </nav>
+      <!--Nav bar, have link to home, family, hobbies NOW HOLIYAYS, and music -->
+      <!--CHANGE TO BOOTSTRAP-->
+      <!-- Copied from bootstrap -->
+      <nav id="navigation" class="navbar navbar-expand-lg navbar-dark" aria-label="Main navigation">
+      <div class="container-fluid">
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNavbar">
+          <ul class="nav justify-content-center">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="family.html">Family</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="hobbies.html">Hobbies & Holidays</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="music.html">Music</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      </nav>
 
-    <main id="containter">
+    <main id="container">
     <!--family-->
       
       <section>
@@ -48,6 +68,43 @@
           somewhere to get the perfect photo!
         </p>
       </div>
+
+      <!--HOLDIAY SECTION-->
+      <section id="second">
+        <h2>Favorite Holiday Activities</h2>
+      </section>
+
+      <div id="holiday_p">
+        <div class="holiday-art">
+          <h3>Santa and a Present</h3>
+          <img src="drawings.svg" alt="SVG of Santa and animated Christmas present">
+        </div>
+      </div>
+
+      <div class="holiday-description">
+        <p>Just in time for the Holidays, 
+          this section describes some of my favorite holiday 
+          activities. I love decorating the tree, making my Mom's 
+          famous sugar cookies, watching Christmas movies (like Die Hard,
+           yes its a Christmas movie), and wrapping presents for my family!
+        </p>
+
+        <!--dropdown inspo from W3, js to add/remove class-->
+        <button id="myBtn" type="button" aria-expanded="false" aria-controls="myDropdown">
+            Favorite Holiday Activities RANKED:
+          </button>
+          <div id="myDropdown" class="holiday-dropdown">
+            <ul>
+              <li>1. Decorating the Christmas tree</li>
+              <li>2. Baking Christmas cookies</li>
+              <li>3. Watching holiday movies</li>
+              <li>4. Looking at Christmas lights</li>
+              <li>5. Wrapping presents</li>
+            </ul>
+          </div>
+      </div>
+        
+
     </main>
 
     <footer>
@@ -57,8 +114,19 @@
     </footer>
     
     <script>
+      document.getElementById("myBtn").onclick = function() {
+        myFunction();
+      };
 
+      function myFunction() {
+        document.getElementById("myDropdown").classList.toggle("show");
+
+        var button = document.getElementById("myBtn");
+        button.setAttribute("aria-expanded", button.getAttribute("aria-expanded") === "false" ? "true" : "false");
+      }
     </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
   </body>
 </html>
