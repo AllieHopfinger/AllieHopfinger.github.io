@@ -207,6 +207,8 @@ header {
 .holiday_desc {
   max-width: 650px;
   padding: 15px;
+  background-color: rgb(1, 108, 170);
+  color: #ffffff;
 }
 
 /** holiday dropdown **/
