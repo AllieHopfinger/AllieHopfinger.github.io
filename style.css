@@ -150,6 +150,7 @@ header {
 
 .album_cover p{
   margin-bottom: 0 !important;
+}
 
   /** hobby stuff **/
 #hobbies_p{
@@ -185,31 +186,31 @@ header {
   color: #ffffff;
 }
 
-.holiday-art {
+.holiday_art {
   background-color: #4cc3eb;
   padding: 15px;
   text-align: center;
   border-radius: 8px;
 }
 
-.holiday-art svg {
+.holiday_art svg {
   max-width: 100%;
   height: auto;
 }
 
-.holiday-art img {
+.holiday_art img {
     width: 100%;
     max-width: 440px;
     height: auto;
 }
 
-.holiday-description {
+.holiday_description {
   max-width: 650px;
   padding: 15px;
 }
 
 /** holiday dropdown **/
-.holiday-dropdown {
+.holiday_dropdown {
   display: none;
   background-color: #ffffff;
   color: rgb(0, 73, 115);
@@ -218,7 +219,7 @@ header {
   border-radius: 5px;
 }
 
-.holiday-dropdown.show {
+.holiday_dropdown.show {
   display: block;
 }
 
@@ -226,7 +227,7 @@ header {
   background-color: #ffffff;
   color: rgb(0, 73, 115);
   border: 2px solid rgb(0, 73, 115);
-  padding: 10px 16px;
+  padding: 10px 15px;
   border-radius: 5px;
 }
 
